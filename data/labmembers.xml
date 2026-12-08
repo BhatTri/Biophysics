@@ -73,6 +73,15 @@
         <email>MS22112</email>
         <display>true</display>
  </member>
+
+  <member>
+        <name>Pranay [BSMS, 2026 - ]  </name> 
+        <image_link>./images/gallery/Pranay.jpeg </image_link>
+          <position> Master Thesis Student</position>
+         <additional>Project: RBCs Shape Dynamics.</additional>
+        <email>MP24005 </email>
+        <display>true</display>
+    </member>
     
        <member>
         <name>Avneesh [BSMS, 2024 - ]  </name> 
@@ -128,14 +137,7 @@
         <display>true</display>
     </member>
 
- <member>
-        <name>Aryan Sharma [BSMS, 2026 - ]  </name> 
-        <image_link>./images/gallery/Aryan.png </image_link>
-          <position> Project Student </position>
-         <additional>Project: Membrane Shape Dynamics.</additional>
-        <email>MS24016 </email>
-        <display>true</display>
-    </member>
+
 
  <member>
         <name>Ayushmann [BSMS, 2026 - ]  </name> 
